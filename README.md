@@ -1,1 +1,2 @@
 # Personal-Transaction-Manager
+Personal Transaction Manager is a full-stack web application developed to help users manage their personal finances. It allows users to record and track income and expenses, view transaction history, and monitor their overall financial balance. The backend is developed using Spring Boot, with REST APIs handling application operations. Spring Data JPA and PostgreSQL are used for database interaction and persistent data storage.
